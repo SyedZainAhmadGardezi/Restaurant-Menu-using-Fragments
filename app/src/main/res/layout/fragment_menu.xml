@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp">
+
+
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Order Type"
+            android:textStyle="bold"
+            android:layout_marginTop="35dp" />
+
+        <RadioGroup
+            android:id="@+id/radioOrderType"
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rbPickup"
+                android:text="Pickup"
+                android:checked="true"
+
+                />
+
+            <RadioButton
+                android:id="@+id/rbDelivery"
+                android:text="Delivery"
+                android:layout_marginStart="30dp" />
+        </RadioGroup>
+
+
+        <EditText
+            android:id="@+id/etName"
+            android:hint="Enter name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/rounded_border" />
+
+
+        <EditText
+            android:id="@+id/etAddress"
+            android:hint="Enter delivery address"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/rounded_border" />
+
+
+        <ListView
+            android:id="@+id/menuListView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:divider="@null" />
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Payment Method"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp" />
+
+        <RadioGroup
+            android:id="@+id/radioPayment"
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rbCash"
+                android:text="Cash"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/rbCard"
+                android:text="Card"
+                android:layout_marginStart="30dp" />
+        </RadioGroup>
+
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="20dp">
+
+            <Button
+                android:id="@+id/btnOrderNow"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:text="Order Now"
+                android:backgroundTint="#FF7A33"
+                android:textColor="@android:color/white"
+                android:layout_height="50dp" />
+
+            <Button
+                android:id="@+id/btnClear"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:text="Clear"
+                android:layout_height="50dp"
+                android:layout_marginStart="10dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
